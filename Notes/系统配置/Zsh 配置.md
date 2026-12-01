@@ -1,4 +1,4 @@
-Zsh 是 Arch Linux 的默认交互 shell，本笔记记录基于 [[Oh My Zsh]] + [[Powerlevel10k]] 的配置方案。
+本机使用 Zsh 作为交互式 Shell，配置采用 [[#Oh My Zsh|Oh My Zsh]] 和 [[Powerlevel10k]]。
 
 ---
 
